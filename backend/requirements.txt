@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pandas
+praw
+google-api-python-client
+python-dotenv
+httpx
+google-generativeai
+feedparser
